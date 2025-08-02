@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .profile-card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 320px;
+    }
+
+    .profile-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .profile-card h2 {
+      margin: 10px 0 5px;
+    }
+
+    .profile-card p {
+      color: #666;
+      margin: 5px 0;
+    }
+
+    .bio {
+      font-style: italic;
+      color: #444;
+      margin: 15px 0;
+    }
+
+    .social-icons a {
+      margin: 0 8px;
+      text-decoration: none;
+      color: #3498db;
+      font-size: 20px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+    border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-card">
+    <img src="c:\Users\ADMIN\OneDrive\Pictures\WhatsApp Image 2025-07-28 at 14.06.04_223f3a8d.jpg" alt="Profile Picture" id="profile-pic">
+    <h2 id="name">John Doe</h2>
+    <p id="email">john@example.com</p>
+    <p class="bio" id="bio">Web developer & tech enthusiast.</p>
+
+    <div class="social-icons">
+      <a href="#" title="Instagram">📷</a>
+      <a href="#" title="LinkedIn">💼</a>
+      <a href="#" title="GitHub">💻</a>
+    </div>
+
+    <button onclick="editProfile()">Edit Profile</button>
+  </div>
+
+  <script>
+    function editProfile() {
+      const newName = prompt("Enter your name:");
+      const newEmail = prompt("Enter your email:");
+      const newBio = prompt("Enter your bio:");
+
+      if (newName) document.getElementById("name").textContent = newName;
+      if (newEmail) document.getElementById("email").textContent = newEmail;
+      if (newBio) document.getElementById("bio").textContent = newBio;
+    }
+  </script>
+
+</body>
+</html>
